@@ -1,0 +1,17 @@
+E:\демо\demo\obj\Debug\demo.csproj.AssemblyReference.cache
+E:\демо\demo\obj\Debug\demo.EditPartnerForm.resources
+E:\демо\demo\obj\Debug\demo.Form1.resources
+E:\демо\demo\obj\Debug\demo.Properties.Resources.resources
+E:\демо\demo\obj\Debug\demo.csproj.GenerateResource.cache
+E:\демо\demo\obj\Debug\demo.csproj.CoreCompileInputs.cache
+E:\демо\demo\bin\Debug\demo.exe.config
+E:\демо\demo\bin\Debug\demo.exe
+E:\демо\demo\bin\Debug\demo.pdb
+E:\демо\demo\bin\Debug\EntityFramework.dll
+E:\демо\demo\bin\Debug\EntityFramework.SqlServer.dll
+E:\демо\demo\bin\Debug\EntityFramework.xml
+E:\демо\demo\bin\Debug\EntityFramework.SqlServer.xml
+E:\демо\demo\obj\Debug\demo.csproj.Up2Date
+E:\демо\demo\obj\Debug\demo.exe
+E:\демо\demo\obj\Debug\demo.pdb
+E:\демо\demo\obj\Debug\demo.exe.config
